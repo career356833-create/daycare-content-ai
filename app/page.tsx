@@ -68,8 +68,8 @@ export default function Home() {
 
   return (
     <main className="min-h-screen bg-gradient-to-br from-sky-50 via-white to-emerald-50">
-      <div className="flex min-h-screen">
-        <aside className="w-72 bg-white/80 backdrop-blur-md border-r border-slate-200 p-6 shadow-sm">
+      <div className="flex flex-col lg:flex-row min-h-screen">
+        <aside className="w-full lg:w-72 bg-white/80 backdrop-blur-md border-r border-slate-200 p-6 shadow-sm">
           <h1 className="text-3xl font-extrabold text-slate-800 mb-2">
             🌈 키즈콘텐츠 AI
           </h1>
@@ -93,7 +93,7 @@ export default function Home() {
           </nav>
         </aside>
 
-        <section className="flex-1 p-10">
+        <section className="flex-1 p-4 lg:p-10">
           <div className="mb-8">
             <p className="text-sm text-sky-600 font-bold mb-2">
               Daycare Content Automation
